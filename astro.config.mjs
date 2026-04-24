@@ -1,0 +1,36 @@
+// @ts-check
+import { defineConfig } from 'astro/config';
+import starlight from '@astrojs/starlight';
+import react from '@astrojs/react';
+import tailwindcss from '@tailwindcss/vite';
+
+export default defineConfig({
+  site: 'https://9bow.github.io',
+  base: '/learn-gemini-app',
+  integrations: [
+    starlight({
+      title: 'Gemini 모바일 앱 활용 가이드',
+      defaultLocale: 'root',
+      locales: {
+        root: { label: '한국어', lang: 'ko' },
+      },
+      sidebar: [
+        { label: '01. AI와 대규모 언어 모델의 이해', autogenerate: { directory: '01-ai-fundamentals' } },
+        { label: '02. Gemini 모바일 앱 시작하기', autogenerate: { directory: '02-getting-started' } },
+        { label: '03. 프롬프트 엔지니어링 기초', autogenerate: { directory: '03-prompt-engineering' } },
+        { label: '04. 문서 작성과 업무 보조', autogenerate: { directory: '04-document-writing' } },
+        { label: '05. 법령 검색 및 정책 문서 해독', autogenerate: { directory: '05-legal-search' } },
+        { label: '06. 데이터 분석과 통계 활용', autogenerate: { directory: '06-data-analysis' } },
+        { label: '07. 시각화와 브리핑 자료 구성', autogenerate: { directory: '07-visualization' } },
+        { label: '08. 멀티모달 활용: 이미지와 카메라', autogenerate: { directory: '08-multimodal' } },
+        { label: '09. 딥 리서치와 심층 분석', autogenerate: { directory: '09-deep-research' } },
+        { label: '10. AI 보안, 윤리, 그리고 미래', autogenerate: { directory: '10-security-ethics' } },
+      ],
+      customCss: ['./src/styles/global.css', './src/styles/custom.css'],
+    }),
+    react(),
+  ],
+  vite: {
+    plugins: [tailwindcss()],
+  },
+});
