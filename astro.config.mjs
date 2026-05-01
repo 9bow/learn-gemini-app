@@ -9,6 +9,16 @@ export default defineConfig({
   base: '/learn-gemini-app',
   integrations: [
     starlight({
+      head: [
+        {
+          tag: 'script',
+          attrs: { async: true, src: 'https://www.googletagmanager.com/gtag/js?id=G-NEVZJFE0PG' },
+        },
+        {
+          tag: 'script',
+          content: `window.dataLayer = window.dataLayer || [];\nfunction gtag(){dataLayer.push(arguments);}\ngtag('js', new Date());\ngtag('config', 'G-NEVZJFE0PG');`,
+        },
+      ],
       title: 'Gemini 모바일 앱 활용 가이드',
       defaultLocale: 'root',
       locales: {
