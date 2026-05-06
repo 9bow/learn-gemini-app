@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360" width="100%" style="max-width:400px">
+  <rect width="400" height="360" rx="16" fill="#f8fafc"/>
+  <text x="200" y="30" text-anchor="middle" font-family="system-ui,sans-serif" font-size="18" font-weight="bold" fill="#0f172a">트랜스포머 기반 AI 모델 계보</text>
+  <!-- Root -->
+  <rect x="115" y="46" width="170" height="40" rx="10" fill="#6366f1"/>
+  <text x="200" y="72" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="bold" fill="#ffffff">트랜스포머 (2017)</text>
+  <!-- Branches -->
+  <line x1="140" y1="86" x2="70" y2="120" stroke="#94a3b8" stroke-width="1.5"/>
+  <line x1="200" y1="86" x2="200" y2="120" stroke="#94a3b8" stroke-width="1.5"/>
+  <line x1="260" y1="86" x2="330" y2="120" stroke="#94a3b8" stroke-width="1.5"/>
+  <!-- Encoder branch -->
+  <rect x="15" y="120" width="110" height="36" rx="8" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="70" y="143" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="bold" fill="#1e40af">인코더 계열</text>
+  <line x1="70" y1="156" x2="70" y2="180" stroke="#93c5fd" stroke-width="1.5"/>
+  <rect x="15" y="180" width="110" height="36" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/>
+  <text x="70" y="203" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="bold" fill="#2563eb">BERT (2018)</text>
+  <line x1="70" y1="216" x2="70" y2="236" stroke="#bfdbfe" stroke-width="1"/>
+  <text x="70" y="252" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#64748b">텍스트 이해·분류</text>
+  <text x="70" y="268" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#64748b">검색 엔진 개선</text>
+  <!-- Enc-Dec branch -->
+  <rect x="145" y="120" width="110" height="36" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="200" y="136" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="bold" fill="#92400e">인코더+디코더</text>
+  <text x="200" y="150" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="bold" fill="#92400e">계열</text>
+  <line x1="200" y1="156" x2="200" y2="180" stroke="#fcd34d" stroke-width="1.5"/>
+  <rect x="145" y="180" width="110" height="36" rx="8" fill="#fffbeb" stroke="#fde68a" stroke-width="1"/>
+  <text x="200" y="203" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="bold" fill="#b45309">T5 / PaLM</text>
+  <line x1="200" y1="216" x2="200" y2="236" stroke="#fde68a" stroke-width="1"/>
+  <text x="200" y="252" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#64748b">번역·요약</text>
+  <!-- Decoder branch -->
+  <rect x="275" y="120" width="110" height="36" rx="8" fill="#dcfce7" stroke="#22c55e" stroke-width="1.5"/>
+  <text x="330" y="143" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="bold" fill="#166534">디코더 계열</text>
+  <line x1="330" y1="156" x2="330" y2="180" stroke="#86efac" stroke-width="1.5"/>
+  <rect x="275" y="180" width="110" height="36" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1"/>
+  <text x="330" y="203" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="bold" fill="#15803d">GPT 계열</text>
+  <line x1="330" y1="216" x2="330" y2="236" stroke="#86efac" stroke-width="1.5"/>
+  <!-- GPT children -->
+  <rect x="275" y="236" width="110" height="36" rx="8" fill="#22c55e"/>
+  <text x="330" y="259" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="bold" fill="#ffffff">Gemini</text>
+  <rect x="275" y="282" width="110" height="28" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1"/>
+  <text x="330" y="301" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" fill="#15803d">ChatGPT · Claude</text>
+  <line x1="330" y1="272" x2="330" y2="282" stroke="#86efac" stroke-width="1"/>
+  <!-- Footer note -->
+  <text x="200" y="340" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#94a3b8">현재 주요 생성형 AI는 모두 트랜스포머 아키텍처 기반</text>
+</svg>

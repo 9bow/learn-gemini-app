@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" style="max-width:400px">
+  <defs>
+    <filter id="shadow" x="-4%" y="-4%" width="108%" height="108%">
+      <feDropShadow dx="0" dy="1" stdDeviation="2" flood-opacity="0.1"/>
+    </filter>
+  </defs>
+  <rect width="400" height="400" rx="16" fill="#f8fafc"/>
+  <text x="200" y="32" text-anchor="middle" font-family="system-ui,sans-serif" font-size="18" font-weight="bold" fill="#0f172a">좋은 프롬프트의 4가지 요소</text>
+  <!-- 역할 -->
+  <rect x="20" y="56" width="170" height="100" rx="12" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="105" y="84" text-anchor="middle" font-family="system-ui,sans-serif" font-size="16" font-weight="bold" fill="#1e40af">역할 (Role)</text>
+  <text x="105" y="108" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" fill="#334155">AI에게 전문가</text>
+  <text x="105" y="124" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" fill="#334155">페르소나를 부여</text>
+  <text x="105" y="146" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#64748b">→ 전문성·관점 조정</text>
+  <!-- 맥락 -->
+  <rect x="210" y="56" width="170" height="100" rx="12" fill="#dcfce7" stroke="#22c55e" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="295" y="84" text-anchor="middle" font-family="system-ui,sans-serif" font-size="16" font-weight="bold" fill="#166534">맥락 (Context)</text>
+  <text x="295" y="108" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" fill="#334155">상황·배경 정보를</text>
+  <text x="295" y="124" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" fill="#334155">AI에게 제공</text>
+  <text x="295" y="146" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#64748b">→ 정확성·관련성 향상</text>
+  <!-- 중앙 프롬프트 -->
+  <circle cx="200" cy="218" r="42" fill="#ffffff" stroke="#6366f1" stroke-width="2"/>
+  <text x="200" y="214" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" font-weight="bold" fill="#4f46e5">프롬프트</text>
+  <text x="200" y="232" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#6366f1">Prompt</text>
+  <!-- 연결선 -->
+  <line x1="105" y1="156" x2="170" y2="185" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="295" y1="156" x2="230" y2="185" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="170" y1="251" x2="105" y2="280" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="230" y1="251" x2="295" y2="280" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <!-- 형식 -->
+  <rect x="20" y="280" width="170" height="100" rx="12" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="105" y="308" text-anchor="middle" font-family="system-ui,sans-serif" font-size="16" font-weight="bold" fill="#92400e">형식 (Format)</text>
+  <text x="105" y="332" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" fill="#334155">출력 결과의</text>
+  <text x="105" y="348" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" fill="#334155">모양을 지정</text>
+  <text x="105" y="370" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#64748b">→ 실용성·활용도 향상</text>
+  <!-- 제약 -->
+  <rect x="210" y="280" width="170" height="100" rx="12" fill="#ede9fe" stroke="#8b5cf6" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="295" y="308" text-anchor="middle" font-family="system-ui,sans-serif" font-size="16" font-weight="bold" fill="#5b21b6">제약 (Constraints)</text>
+  <text x="295" y="332" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" fill="#334155">분량·어투·포함·</text>
+  <text x="295" y="348" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" fill="#334155">제외 사항 지정</text>
+  <text x="295" y="370" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#64748b">→ 맞춤화·정제 효과</text>
+</svg>
