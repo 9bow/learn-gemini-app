@@ -19,7 +19,7 @@ export default defineConfig({
           content: `window.dataLayer = window.dataLayer || [];\nfunction gtag(){dataLayer.push(arguments);}\ngtag('js', new Date());\ngtag('config', 'G-NEVZJFE0PG');`,
         },
       ],
-      title: 'Gemini 모바일 앱 활용 가이드',
+      title: 'Gemini로 배우는 LLM 활용',
       defaultLocale: 'root',
       locales: {
         root: { label: '한국어', lang: 'ko' },
