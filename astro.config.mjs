@@ -19,7 +19,7 @@ export default defineConfig({
           content: `window.dataLayer = window.dataLayer || [];\nfunction gtag(){dataLayer.push(arguments);}\ngtag('js', new Date());\ngtag('config', 'G-NEVZJFE0PG');`,
         },
       ],
-      title: 'Gemini로 배우는 LLM 활용',
+      title: 'Gemini로 배우는 생성형 AI 활용 기초',
       defaultLocale: 'root',
       locales: {
         root: { label: '한국어', lang: 'ko' },
