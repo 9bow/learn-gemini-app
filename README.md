@@ -1,49 +1,47 @@
-# Starlight Starter Kit: Basics
+# Gemini 모바일 앱 활용 가이드
 
-[![Built with Starlight](https://astro.badg.es/v2/built-with-starlight/tiny.svg)](https://starlight.astro.build)
+비기술직 공무원이 Google Gemini 모바일 앱을 업무에 안전하고 실용적으로 활용할 수 있도록 설계한 한국어 자기학습 과정입니다. AI 기본 개념부터 프롬프트, 문서 작성, 법령·정책 분석, 데이터 해석, 멀티모달 활용, 보안과 윤리까지 단계적으로 다룹니다.
 
+## 대상
+
+- AI를 처음 접하거나 업무 적용 방법을 체계적으로 익히려는 공공 부문 실무자
+- Gemini 모바일 앱으로 보고서, 회의록, 정책 문서, 브리핑 자료를 작성하려는 사용자
+- 생성형 AI 활용 과정에서 개인정보, 보안, 환각 검증 기준을 함께 학습하려는 조직
+
+## 구성
+
+- 10개 섹션
+- 77개 MDX 챕터
+- 10개 섹션별 퀴즈
+- 총 약 50시간 분량
+- Astro 6 + Starlight + React 기반
+
+## 커리큘럼
+
+1. AI와 대규모 언어 모델의 이해: AI, ML, DL, LLM, Transformer, 한계와 환각
+2. Gemini 모바일 앱 시작하기: 설치, 인터페이스, 계정, 음성 입력, 플랜, 개인정보 설정
+3. 프롬프트 엔지니어링 기초: 역할, 맥락, 출력 형식, 제약, 반복 개선
+4. 문서 작성과 업무 보조: 보고서, 연설문, 회의록, 보도자료, 공식 이메일
+5. 법령 검색 및 정책 문서 해독: 법률 용어, 입법 예고, 조례, 민원 답변
+6. 데이터 분석과 통계 활용: 출처 제한, 통계 검색, 예산 분석, 추세 분석, 검증
+7. 시각화와 브리핑 자료 구성: 정보 구조화, 표와 목록, Markdown, Canvas, 원페이지 브리핑
+8. 멀티모달 활용: 이미지 생성, 이미지 프롬프팅, 문서 촬영, 현장 문서 분석
+9. 딥 리서치와 심층 분석: 장문 리서치, 정책 동향 분석, 에이전틱 워크플로
+10. AI 보안, 윤리, 그리고 미래: 보안 원칙, 팩트체크, 공공 AI 거버넌스
+
+## 로컬 개발
+
+```bash
+pnpm install
+pnpm dev
+pnpm build
+pnpm preview
 ```
-pnpm create astro@latest -- --template starlight
-```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## 주요 경로
 
-## 🚀 Project Structure
-
-Inside of your Astro + Starlight project, you'll see the following folders and files:
-
-```
-.
-├── public/
-├── src/
-│   ├── assets/
-│   ├── content/
-│   │   └── docs/
-│   └── content.config.ts
-├── astro.config.mjs
-├── package.json
-└── tsconfig.json
-```
-
-Starlight looks for `.md` or `.mdx` files in the `src/content/docs/` directory. Each file is exposed as a route based on its file name.
-
-Images can be added to `src/assets/` and embedded in Markdown with a relative link.
-
-Static assets, like favicons, can be placed in the `public/` directory.
-
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `pnpm install`             | Installs dependencies                            |
-| `pnpm dev`             | Starts local dev server at `localhost:4321`      |
-| `pnpm build`           | Build your production site to `./dist/`          |
-| `pnpm preview`         | Preview your build locally, before deploying     |
-| `pnpm astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `pnpm astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Check out [Starlight’s docs](https://starlight.astro.build/), read [the Astro documentation](https://docs.astro.build), or jump into the [Astro Discord server](https://astro.build/chat).
+- 문서 본문: `src/content/docs/`
+- 퀴즈 데이터: `public/data/quiz/`
+- 공통 학습 컴포넌트: `src/components/learning/`
+- 스타일: `src/styles/`
+- 사이트 설정: `astro.config.mjs`
