@@ -36,6 +36,9 @@ export default defineConfig({
         { label: '09. 딥 리서치와 심층 분석', autogenerate: { directory: '09-deep-research' } },
         { label: '10. AI 보안, 윤리, 그리고 미래', autogenerate: { directory: '10-security-ethics' } },
       ],
+      social: [
+        { icon: 'github', label: 'GitHub', href: 'https://github.com/9bow/learn-gemini-app' },
+      ],
       customCss: ['./src/styles/global.css', './src/styles/custom.css'],
     }),
     react(),

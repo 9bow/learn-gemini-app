@@ -17,6 +17,12 @@ references:
   - title: "Google AI Studio"
     url: "https://aistudio.google.com"
     accessed: "2025-04-24"
+  - title: "Gemini 3 brings upgraded smarts and new capabilities to the Gemini app"
+    url: "https://blog.google/products-and-platforms/products/gemini/gemini-3-gemini-app/"
+    accessed: "2026-05-16"
+  - title: "Gemini 2.5 model family expands"
+    url: "https://blog.google/products-and-platforms/products/gemini/gemini-2-5-model-family-expands/"
+    accessed: "2026-05-16"
 ---
 
 Google은 AI 분야에서 수십 년의 연구 역사를 가지고 있습니다. 트랜스포머 아키텍처를 발명한 곳도 Google이고, BERT, T5 등 주요 모델을 선보인 곳도 Google입니다. 그러나 ChatGPT의 등장으로 생성형 AI 경쟁이 본격화되면서, Google은 Gemini 브랜드 아래 모든 AI 역량을 집결시켰습니다. 이 장에서는 Gemini 브랜드의 역사와 모델 라인업을 살펴봅니다.
@@ -48,49 +54,51 @@ Google은 AI 분야에서 수십 년의 연구 역사를 가지고 있습니다.
 | 2024년 2월 | **Bard → Gemini 앱** 공식 전환 |
 | 2024년 5월 | **Gemini 1.5** 발표 (100만 토큰 컨텍스트) |
 | 2024년 12월 | **Gemini 2.0** 발표 (에이전트 기능 강화) |
-| 2025년 | Gemini 2.0 Flash, Pro 등 상용화 확대 |
+| 2025년 6월 | **Gemini 2.5 Flash·Pro** 안정 버전 공개, 2.5 Flash-Lite preview |
+| 2025년 11월 | **Gemini 3** 가 Gemini 앱에 도입 |
+| 2026년 | Gemini 앱·API의 에이전트, Deep Research, 파일 생성 기능 확대 |
 
 ## Gemini 모델 라인업
 
-Gemini는 단일 모델이 아니라 **용도와 성능에 따른 모델 패밀리** 입니다. 크게 Flash, Pro, Ultra 계열로 구분됩니다.
+Gemini는 단일 모델이 아니라 **용도와 성능에 따른 모델 패밀리** 입니다. 다만 앱에 표시되는 이름은 Google 계정, 구독 플랜, 지역, 실험 기능 상태에 따라 달라집니다. 따라서 아래 표는 "모델 이름을 외우기 위한 표"가 아니라 선택 기준을 이해하기 위한 표입니다.
 
 ### 모델 비교표
 
-| 모델 | 특성 | 속도 | 비용 | 주요 용도 |
-|------|------|------|------|----------|
-| **Gemini 2.0 Flash** | 경량·고속 | 매우 빠름 | 낮음 | 일상적 질문, 빠른 응답 필요 업무 |
-| **Gemini 2.0 Flash Thinking** | 추론 강화 | 빠름 | 중간 | 논리·수학 문제, 복잡한 분석 |
-| **Gemini 1.5 Pro** | 균형형, 초장문 처리 | 중간 | 중간 | 긴 문서 분석, 복잡한 업무 |
-| **Gemini 2.0 Pro** | 최신 고성능 | 중간 | 높음 | 고난도 작업, 전문 분야 |
-| **Gemini Ultra** | 최고 성능 | 느림 | 매우 높음 | 최복잡 연구·분석 |
-| **Gemini Nano** | 초경량, 온디바이스 | 즉각 | 최저 | 스마트폰 내장, 오프라인 동작 |
+| 계열 | 특성 | 주요 용도 |
+|------|------|----------|
+| **Flash / Flash-Lite** | 빠른 응답과 비용 효율 중심 | 일상 질문, 요약, 번역, 간단한 문서 초안 |
+| **Pro / Thinking** | 복잡한 추론과 멀티모달 이해 중심 | 긴 문서 분석, 정책 비교, 코드·데이터 해석 |
+| **Deep Think / Ultra급 기능** | 더 긴 사고 시간과 고난도 문제 해결 중심 | 복잡한 연구, 수학·과학·설계 문제 |
+| **Nano** | 온디바이스 경량 모델 | 스마트폰 내장 기능, 일부 오프라인 보조 기능 |
 
 ### Gemini Flash: 일상의 AI
 
-**Gemini Flash** 는 빠른 속도와 낮은 비용으로 일상적인 업무에 최적화된 모델입니다. Gemini 앱의 무료 사용자에게 제공되는 기본 모델로, 대부분의 일반적인 질문·요약·번역·작성 작업을 처리합니다. 응답 속도가 매우 빠르기 때문에 대화 흐름이 끊기지 않습니다.
+**Gemini Flash** 는 빠른 속도와 낮은 비용으로 일상적인 업무에 최적화된 모델입니다. 대부분의 일반적인 질문·요약·번역·작성 작업을 처리합니다. 응답 속도가 매우 빠르기 때문에 대화 흐름이 끊기지 않습니다.
 
 ### Gemini Pro: 균형 잡힌 고성능
 
-**Gemini Pro** 는 성능과 비용의 균형점에 있는 모델입니다. 특히 **Gemini 1.5 Pro** 는 최대 100만 토큰이라는 업계 최대 수준의 컨텍스트 윈도우를 제공해, 수백 페이지 분량의 문서를 한 번에 분석할 수 있습니다. 복잡한 보고서 작성, 대용량 데이터 분석, 코드 검토 등에 적합합니다.
+**Gemini Pro** 는 성능과 비용의 균형점에 있는 모델입니다. Gemini 2.5 계열부터는 reasoning을 강화한 "thinking" 모델 흐름이 본격화되었고, Gemini 3는 Gemini 앱에서 더 나은 추론·멀티모달 이해·응답 구성 능력을 제공하는 방향으로 소개되었습니다. 복잡한 보고서 작성, 대용량 문서 검토, 코드·데이터 해석 등에 적합합니다.
 
 ### Gemini Ultra / Advanced: 최고 성능
 
-**Gemini Ultra** 는 Google이 보유한 최고 성능 모델로, 주로 연구·전문 분야에 활용됩니다. 소비자 서비스에서는 **Gemini Advanced** 라는 이름으로 제공되며, Google One AI Premium 구독을 통해 사용할 수 있습니다.
+**Gemini Ultra / Deep Think** 계열 기능은 더 긴 사고 시간과 고난도 문제 해결을 목표로 합니다. Google은 Gemini 앱에서 Deep Think를 Google AI Ultra 구독자에게 제공한다고 안내했으며, 이런 기능은 모든 사용자에게 동일하게 보이는 기본 모델이라기보다 고급 기능으로 이해하는 편이 안전합니다.
 
 ### Gemini Nano: 스마트폰 속의 AI
 
 **Gemini Nano** 는 인터넷 연결 없이도 스마트폰에서 직접 동작하는 초경량 모델입니다. Google Pixel 시리즈와 일부 삼성 갤럭시 기기에 내장되어, 통화 내용 요약, 메시지 자동 완성, 오프라인 번역 등을 지원합니다.
 
-## Gemini 앱에서 사용되는 모델
+## Gemini 앱에서 모델을 고르는 법
 
 Gemini 모바일 앱에서 실제 사용할 수 있는 모델은 구독 플랜에 따라 다릅니다.
 
-| 플랜 | 사용 가능 모델 | 특이사항 |
+| 선택 기준 | 적합한 모델 계열 | 판단 질문 |
 |------|-------------|---------|
-| **무료** | Gemini 2.0 Flash | 일반 대화, 이미지 분석, 구글 검색 연동 |
-| **Google One AI Premium** | Gemini 2.0 Pro, Advanced | 딥 리서치, 확장된 기능, 1.5 Pro 옵션 |
+| 빠른 답변 | Flash / Flash-Lite | "간단한 요약이나 문장 정리가 필요한가?" |
+| 정확한 분석 | Pro / Thinking | "근거 비교, 긴 문서, 정책 해석이 필요한가?" |
+| 깊은 연구 | Deep Research / Deep Think | "여러 출처를 조사하고 계획을 검토해야 하는가?" |
+| 기기 내 보조 | Nano | "스마트폰 기본 기능 안에서 즉시 처리되는가?" |
 
-앱 내에서 우측 상단 모델 선택 버튼을 통해 사용 중인 모델을 확인하고 변경할 수 있습니다.
+앱 내 모델 선택 버튼을 통해 사용 중인 모델을 확인하고 변경할 수 있습니다. 조직 계정이나 공공기관 환경에서는 관리자 정책, 지역, 보안 설정에 따라 일부 모델·연결 앱·파일 기능이 제한될 수 있습니다.
 
 {/* screenshot: Gemini 앱 내 모델 선택 화면 */}
 
@@ -123,8 +131,8 @@ Android 스마트폰에서 Gemini는 Google 어시스턴트의 후속 AI로 자�
 ## 핵심 정리
 
 - Gemini는 2024년 2월 Google Bard를 대체해 출시된 Google의 통합 AI 브랜드이다
-- Gemini 모델은 **Flash** (빠른 일상용), **Pro** (균형 고성능), **Ultra/Advanced** (최고 성능), **Nano** (온디바이스 경량)로 구성된다
-- Gemini 무료 앱에서는 Gemini 2.0 Flash를, Google One AI Premium 구독 시 Gemini Advanced(Pro/Ultra급)를 사용할 수 있다
+- Gemini 모델은 **Flash** (빠른 일상용), **Pro/Thinking** (복잡한 분석), **Deep Think/Ultra급 기능** (고난도 문제), **Nano** (온디바이스 경량)로 이해하면 쉽다
+- 실제 Gemini 앱의 모델명과 사용 가능 기능은 계정, 플랜, 지역, 관리자 정책에 따라 달라진다
 - Gemini는 텍스트뿐 아니라 이미지·음성·코드를 통합 처리하는 **네이티브 멀티모달 모델** 로 설계되었다
 - Google Workspace(Gmail, Docs, Sheets, Meet)와 Android에 통합되어 업무 환경 전반에서 AI 지원을 받을 수 있다
 - Google 생태계를 사용하는 환경에서는 Gemini가 타 AI 대비 특히 강력한 통합 경험을 제공한다
