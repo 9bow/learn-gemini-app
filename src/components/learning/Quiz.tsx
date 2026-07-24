@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, type ReactNode } from 'react';
 
 interface QuizQuestion {
   id: string;
@@ -10,6 +10,35 @@ interface QuizQuestion {
 
 interface QuizProps {
   section: string;
+}
+
+function renderInline(text: string, keyPrefix: string): ReactNode[] {
+  return text.split(/(`[^`]+`|\n)/g).filter(Boolean).map((part, index) => {
+    if (part === '\n') return <br key={`${keyPrefix}-br-${index}`} />;
+    if (part.startsWith('`') && part.endsWith('`')) {
+      return <code key={`${keyPrefix}-code-${index}`}>{part.slice(1, -1)}</code>;
+    }
+    return <span key={`${keyPrefix}-text-${index}`}>{part}</span>;
+  });
+}
+
+function renderText(text: string): ReactNode[] {
+  const nodes: ReactNode[] = [];
+  const codeBlock = /```(?:\w+)?\n([\s\S]*?)```/g;
+  let cursor = 0;
+  let match: RegExpExecArray | null;
+
+  while ((match = codeBlock.exec(text)) !== null) {
+    nodes.push(...renderInline(text.slice(cursor, match.index), `before-${match.index}`));
+    nodes.push(
+      <pre key={`block-${match.index}`} style={{ overflowX: 'auto' }}>
+        <code>{match[1]}</code>
+      </pre>,
+    );
+    cursor = match.index + match[0].length;
+  }
+  nodes.push(...renderInline(text.slice(cursor), `after-${cursor}`));
+  return nodes;
 }
 
 export default function Quiz({ section }: QuizProps) {
@@ -88,7 +117,7 @@ export default function Quiz({ section }: QuizProps) {
       <div style={{ fontSize: '0.85rem', color: 'var(--sl-color-gray-3)', marginBottom: '0.5rem' }}>
         {currentIndex + 1} / {questions.length}
       </div>
-      <h4 style={{ marginTop: 0 }}>{current.question}</h4>
+      <h4 style={{ marginTop: 0 }}>{renderText(current.question)}</h4>
       <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
         {current.options.map((option, i) => {
           let bg = 'var(--sl-color-gray-6)';
@@ -110,7 +139,7 @@ export default function Quiz({ section }: QuizProps) {
                 fontSize: '0.95rem',
               }}
             >
-              {option}
+              {renderText(option)}
             </button>
           );
         })}
@@ -118,7 +147,7 @@ export default function Quiz({ section }: QuizProps) {
       {showExplanation && (
         <div style={{ marginTop: '1rem', padding: '0.75rem', background: 'var(--sl-color-gray-7)', borderRadius: '0.25rem', borderLeft: '3px solid var(--sl-color-accent)' }}>
           <strong>{selectedAnswer === current.answer ? '정답입니다!' : '오답입니다.'}</strong>
-          <p style={{ margin: '0.5rem 0 0' }}>{current.explanation}</p>
+          <p style={{ margin: '0.5rem 0 0' }}>{renderText(current.explanation)}</p>
         </div>
       )}
       {showExplanation && (

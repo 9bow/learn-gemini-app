@@ -8,7 +8,7 @@ learning_objectives:
   - "Gemini Flash, Pro, Ultra의 차이와 적합한 용도를 구분할 수 있다"
   - "Gemini 앱과 Google AI 생태계의 주요 구성 요소를 파악한다"
 prerequisites:
-  - "05-ai-services-comparison: 주요 AI 서비스 비교"
+  - "05-ai-services-comparison"
 estimated_minutes: 30
 references:
   - title: "Google DeepMind - Gemini"
@@ -25,15 +25,13 @@ references:
     accessed: "2026-05-16"
 ---
 
-Google은 AI 분야에서 수십 년의 연구 역사를 가지고 있습니다. 트랜스포머 아키텍처를 발명한 곳도 Google이고, BERT, T5 등 주요 모델을 선보인 곳도 Google입니다. 그러나 ChatGPT의 등장으로 생성형 AI 경쟁이 본격화되면서, Google은 Gemini 브랜드 아래 모든 AI 역량을 집결시켰습니다. 이 장에서는 Gemini 브랜드의 역사와 모델 라인업을 살펴봅니다.
+Google 연구진은 트랜스포머 아키텍처 논문과 BERT, T5 등 언어 모델 연구에 기여했습니다. 생성형 AI 제품 경쟁이 본격화된 뒤 Google은 소비자용 대화 서비스와 모델을 Gemini 브랜드로 통합했습니다. 이 장에서는 공식 발표로 확인되는 전환 과정과 현재 앱에서 모델을 선택하는 기준을 살펴봅니다.
 
 ## Bard에서 Gemini로: 역사
 
 ### Bard의 탄생 (2023년 3월)
 
-2022년 11월 ChatGPT가 출시되자, Google은 긴장했습니다. "검색의 종말"이라는 말이 나올 정도로 LLM 기반 대화형 AI는 Google의 핵심 비즈니스인 검색 엔진을 위협했습니다. Google은 서둘러 **Bard** 를 출시했습니다. Bard는 Google의 LaMDA(Language Model for Dialogue Applications) 기반으로 시작했다가, 이후 PaLM 2 모델로 전환되었습니다.
-
-초기 Bard는 출시 직후 데모에서 오류가 발생해 구글 주가가 하락하는 해프닝도 있었습니다. 이 사건은 생성형 AI의 환각 현상이 얼마나 큰 위험인지를 전 세계에 알리는 계기가 되기도 했습니다.
+Google은 2023년 3월 대화형 AI 서비스 **Bard** 의 공개 접근을 시작했습니다. Bard는 LaMDA 계열 기술을 바탕으로 출발했고 이후 PaLM 2로 전환되었습니다. 이 시기의 제품 사례는 생성형 AI 응답이 그럴듯해도 사실 검증이 필요하다는 점을 보여줍니다.
 
 ### Gemini로의 전환 (2023년 12월~2024년 2월)
 
@@ -85,7 +83,7 @@ Gemini는 단일 모델이 아니라 **용도와 성능에 따른 모델 패밀�
 
 ### Gemini Nano: 스마트폰 속의 AI
 
-**Gemini Nano** 는 인터넷 연결 없이도 스마트폰에서 직접 동작하는 초경량 모델입니다. Google Pixel 시리즈와 일부 삼성 갤럭시 기기에 내장되어, 통화 내용 요약, 메시지 자동 완성, 오프라인 번역 등을 지원합니다.
+**Gemini Nano** 는 일부 기기 내 AI 기능을 위해 설계된 경량 모델 계열입니다. 실제 온디바이스 처리 여부와 지원 기능은 기기, 운영체제, 앱 버전에 따라 다르므로 "Gemini Nano를 사용하면 모든 요청이 오프라인 처리된다"고 해석해서는 안 됩니다.
 
 ## Gemini 앱에서 모델을 고르는 법
 
@@ -126,7 +124,7 @@ Android 스마트폰에서 Gemini는 Google 어시스턴트의 후속 AI로 자�
 
 ### Google AI Studio (개발자용)
 
-일반 사용자보다는 개발자를 위한 플랫폼이지만, Gemini API를 직접 테스트하고 프롬프트를 실험해볼 수 있는 공간입니다. 무료로 접근 가능하며, 고급 모델을 실험해보고 싶은 사용자에게 유용합니다.
+일반 사용자보다는 개발자를 위한 플랫폼으로, Gemini API 모델과 프롬프트를 시험할 수 있습니다. 과금, 무료 할당량, 데이터 처리 조건은 프로젝트와 시점에 따라 달라지므로 Google AI Studio와 API 요금 문서를 별도로 확인해야 합니다.
 
 ## 핵심 정리
 
