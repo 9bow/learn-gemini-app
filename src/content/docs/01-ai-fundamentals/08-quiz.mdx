@@ -3,11 +3,32 @@ title: "섹션 복습 퀴즈"
 description: "AI와 대규모 언어 모델에 대한 핵심 개념을 점검합니다"
 sidebar:
   order: 8
+learning_objectives:
+  - "AI·머신러닝·딥러닝·대규모 언어 모델의 관계를 구분할 수 있다"
+  - "모델의 출력은 검증이 필요한 생성 결과임을 설명할 수 있다"
+prerequisites:
+  - "01-ai-fundamentals의 01-01부터 01-07까지 학습"
 estimated_minutes: 20
+references:
+  - title: "Attention Is All You Need"
+    url: "https://arxiv.org/abs/1706.03762"
+    accessed: "2026-08-23"
 ---
 
 import Quiz from '../../../components/learning/Quiz.tsx';
 
 이 퀴즈를 통해 AI와 대규모 언어 모델에 대해 학습한 핵심 개념을 점검해 보세요. 각 문제를 풀고 해설을 확인하면서 이해가 부족한 부분을 파악할 수 있습니다.
+
+## 퀴즈 진행 흐름
+
+```text
+┌──────────────┐    ┌──────────┐    ┌──────────────┐
+│ 핵심 개념 복습 │ ─▶ │ 문항 풀이 │ ─▶ │ 해설로 재점검 │
+└──────────────┘    └──────────┘    └──────┬───────┘
+                                          │
+                                 ┌────────▼────────┐
+                                 │ 관련 챕터로 돌아가기 │
+                                 └─────────────────┘
+```
 
 <Quiz client:load section="01-ai-fundamentals" />

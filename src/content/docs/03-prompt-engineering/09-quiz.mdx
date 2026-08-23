@@ -3,11 +3,28 @@ title: "섹션 복습 퀴즈"
 description: "프롬프트 엔지니어링 기초 개념을 점검합니다"
 sidebar:
   order: 9
+learning_objectives:
+  - "목표·맥락·형식·제약 조건을 포함한 프롬프트를 점검할 수 있다"
+  - "출력 검토와 단계적 개선이 필요한 이유를 설명할 수 있다"
+prerequisites:
+  - "03-prompt-engineering의 03-01부터 03-08까지 학습"
 estimated_minutes: 20
+references:
+  - title: "Gemini API Prompt Design Strategies"
+    url: "https://ai.google.dev/gemini-api/docs/prompting-strategies"
+    accessed: "2026-08-23"
 ---
 
 import Quiz from '../../../components/learning/Quiz.tsx';
 
 프롬프트 엔지니어링의 4가지 요소, 단계적 개선 기법, 흔한 실수 패턴 등 이 섹션에서 학습한 내용을 퀴즈로 점검해 보세요.
+
+## 퀴즈 진행 흐름
+
+```text
+┌───────────────────┐    ┌──────────┐    ┌──────────────┐
+│ 목표·맥락·형식·제약 확인 │ ─▶ │ 문항 풀이 │ ─▶ │ 해설로 수정 지점 찾기 │
+└───────────────────┘    └──────────┘    └──────────────┘
+```
 
 <Quiz client:load section="03-prompt-engineering" />

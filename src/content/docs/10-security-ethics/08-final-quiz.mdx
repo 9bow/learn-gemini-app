@@ -3,12 +3,29 @@ title: "최종 점검 문제"
 description: "AI 보안, 윤리, 그리고 전체 학습 내용을 종합적으로 점검합니다"
 sidebar:
   order: 8
+learning_objectives:
+  - "AI 활용 전 데이터·권한·결과 검토의 순서를 설명할 수 있다"
+  - "고위험 판단에서 사람의 검토와 원문 확인이 필요한 이유를 구분할 수 있다"
+prerequisites:
+  - "10-security-ethics의 10-01부터 10-07까지 학습"
 estimated_minutes: 20
+references:
+  - title: "Gemini Apps Privacy Hub"
+    url: "https://support.google.com/gemini/answer/13594961"
+    accessed: "2026-08-23"
 ---
 
 import Quiz from '../../../components/learning/Quiz.tsx';
 
 이 퀴즈로 AI 보안과 윤리에 대한 이해도를 확인하고, 전체 학습을 마무리해 보세요.
+
+## 최종 점검 흐름
+
+```text
+┌─────────────┐    ┌──────────┐    ┌──────────────────┐
+│ 데이터·권한 위험 확인 │ ─▶ │ 문항 풀이 │ ─▶ │ 사람 검토와 출처 확인 │
+└─────────────┘    └──────────┘    └──────────────────┘
+```
 
 <Quiz section="10-security-ethics" client:load />
 
