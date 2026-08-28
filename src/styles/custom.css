@@ -22,6 +22,12 @@
   grid-template-columns: 100%;
 }
 
+/* 이미지가 없는 Hero는 Starlight의 빈 이미지 열을 만들지 않는다. */
+@media (min-width: 50rem) {
+  .hero:not(:has(> img, > .hero-html)) { grid-template-columns: minmax(0, 1fr); }
+  .hero:not(:has(> img, > .hero-html)) .copy > * { max-width: none; }
+}
+
 .hero h1,
 .hero .tagline {
   width: 100%;
