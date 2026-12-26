@@ -14,7 +14,7 @@
 - 76개 학습 챕터 + 홈 문서 1개
 - 10개 섹션별 퀴즈 JSON 데이터
 - 각 챕터에 학습 목표와 예상 학습 시간 제공
-- Astro 6 + Starlight + React 기반
+- Astro 7 + Starlight + React 기반
 
 ## 커리큘럼
 
