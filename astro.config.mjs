@@ -7,6 +7,12 @@ import tailwindcss from '@tailwindcss/vite';
 export default defineConfig({
   site: 'https://9bow.github.io',
   base: '/learn-gemini-app',
+  redirects: {
+    '/02-getting-started/07-quiz/': '/learn-gemini-app/02-getting-started/09-quiz/',
+    '/07-visualization/07-quiz/': '/learn-gemini-app/07-visualization/08-quiz/',
+    '/08-multimodal/08-quiz/': '/learn-gemini-app/08-multimodal/09-quiz/',
+    '/09-deep-research/07-quiz/': '/learn-gemini-app/09-deep-research/08-quiz/',
+  },
   integrations: [
     starlight({
       head: [
